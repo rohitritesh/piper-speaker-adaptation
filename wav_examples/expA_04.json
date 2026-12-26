@@ -1,0 +1,9 @@
+{
+  "text": "Could you please pass me the salt and pepper?",
+  "wav_path": "wav_examples/expA_04.wav",
+  "sample_rate": 22050,
+  "audio_duration_seconds": 2.0666,
+  "synthesis_seconds": 0.0683,
+  "real_time_factor": 0.033,
+  "model": "checkpoints/expA/model.onnx"
+}
